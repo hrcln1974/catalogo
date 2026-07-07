@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chocolano | Chocolates Artesanais</title>
+
+<meta name="description" content="Cones trufados, barrinhas recheadas, bombons artesanais e kits especiais. Faça seu pedido pelo WhatsApp.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--chocolate:#4a2c1a;
+--dark:#2d1810;
+--gold:#d4a74e;
+--cream:#fff8f0;
+--white:#ffffff;
+--green:#25D366;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--cream);
+color:#333;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+z-index:999;
+background:rgba(74,44,26,.95);
+backdrop-filter:blur(10px);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 0;
+}
+
+.logo{
+font-size:1.8rem;
+font-weight:800;
+color:white;
+}
+
+.logo span{
+color:var(--gold);
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+url('https://images.unsplash.com/photo-1549007994-cb92caebd54b?q=80&w=1600');
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+padding:120px 20px;
+}
+
+.hero-content{
+max-width:850px;
+margin:auto;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:20px;
+line-height:1.2;
+}
+
+.hero p{
+font-size:1.1rem;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:var(--gold);
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+section{
+padding:80px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.section-title h2{
+font-size:2.2rem;
+color:var(--chocolate);
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:16px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card h3{
+color:var(--chocolate);
+margin-bottom:10px;
+}
+
+.benefits{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.benefit{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+}
+
+.steps{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.step{
+background:white;
+padding:25px;
+border-radius:15px;
+text-align:center;
+}
+
+.cta{
+background:linear-gradient(135deg,var(--chocolate),var(--dark));
+color:white;
+text-align:center;
+}
+
+.cta h2{
+font-size:2rem;
+margin-bottom:20px;
+}
+
+.faq-item{
+background:white;
+margin-bottom:15px;
+border-radius:10px;
+overflow:hidden;
+}
+
+.faq-question{
+padding:18px;
+font-weight:600;
+cursor:pointer;
+}
+
+.faq-answer{
+display:none;
+padding:18px;
+border-top:1px solid #eee;
+}
+
+footer{
+background:var(--dark);
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:var(--green);
+color:white;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+box-shadow:0 8px 25px rgba(0,0,0,.3);
+z-index:999;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.1rem;
+}
+
+.menu{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">Choco<span>lano</span></div>
+
+<div class="menu">
+<a href="#produtos">Produtos</a>
+<a href="#beneficios">Benefícios</a>
+<a href="#pedido">Pedido</a>
+<a href="#faq">FAQ</a>
+</div>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>O sabor que transforma momentos em memórias.</h1>
+
+<p>
+Cones trufados, barrinhas recheadas, bombons artesanais e kits especiais produzidos com carinho para tornar qualquer ocasião ainda mais especial.
+</p>
+
+<a href="https://wa.me/5521973000824?text=Olá,%20vim%20pelo%20site%20da%20Cocolano" class="btn">
+🍫 Fazer Pedido Agora
+</a>
+
+</div>
+
+</section>
+
+<section id="produtos">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Nossos Produtos</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511381939415-e44015466834?q=80&w=1200">
+<div class="card-content">
+<h3>Cones Trufados</h3>
+<p>Recheios cremosos e sabores irresistíveis.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606312619344-3c6f2d9d51f4?q=80&w=1200">
+<div class="card-content">
+<h3>Barrinhas Recheadas</h3>
+<p>Chocolate artesanal com muito sabor.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1571506165871-ee72a35bc9d4?q=80&w=1200">
+<div class="card-content">
+<h3>Bombons</h3>
+<p>Perfeitos para presentear ou vender.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="beneficios">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Por que escolher a Cocolano?</h2>
+</div>
+
+<div class="benefits">
+
+<div class="benefit">
+<h3>🍫 Produção Artesanal</h3>
+<p>Feito com carinho e atenção aos detalhes.</p>
+</div>
+
+<div class="benefit">
+<h3>⭐ Ingredientes Selecionados</h3>
+<p>Mais sabor e qualidade em cada mordida.</p>
+</div>
+
+<div class="benefit">
+<h3>🎁 Ideal para Presentear</h3>
+<p>Kits especiais para qualquer ocasião.</p>
+</div>
+
+<div class="benefit">
+<h3>🚚 Entrega Local</h3>
+<p>Entrega combinada de forma prática.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="pedido">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Como Fazer Seu Pedido</h2>
+</div>
+
+<div class="steps">
+
+<div class="step">
+<h3>1</h3>
+<p>Escolha seus produtos.</p>
+</div>
+
+<div class="step">
+<h3>2</h3>
+<p>Clique no WhatsApp.</p>
+</div>
+
+<div class="step">
+<h3>3</h3>
+<p>Receba atendimento.</p>
+</div>
+
+<div class="step">
+<h3>4</h3>
+<p>Combine sua entrega.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<div class="container">
+
+<h2>Pronto para experimentar?</h2>
+
+<p style="margin-bottom:25px">
+Faça seu pedido agora mesmo e descubra o sabor da Cocolano.
+</p>
+
+<a href="https://wa.me/5521973000824?text=Olá,%20quero%20fazer%20um%20pedido" class="btn">
+📲 Pedir pelo WhatsApp
+</a>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Perguntas Frequentes</h2>
+</div>
+
+<div class="faq-item">
+<div class="faq-question">Vocês fazem encomendas?</div>
+<div class="faq-answer">Sim. Entre em contato pelo WhatsApp para verificar disponibilidade.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question">Vocês entregam?</div>
+<div class="faq-answer">Sim. A entrega local é combinada diretamente no atendimento.</div>
+</div>
+
+<div class="faq-item">
+<div class="faq-question">Posso comprar para revenda?</div>
+<div class="faq-answer">Sim. Consulte condições especiais pelo WhatsApp.</div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Cocolano</h3>
+<p>Chocolates Artesanais feitos com carinho.</p>
+<p>WhatsApp: (21) 97300-0824</p>
+
+</footer>
+
+<a class="whatsapp"
+href="https://wa.me/5521973000824?text=Olá,%20vim%20pelo%20site%20da%20Cocolano">
+💬 </a>
+
+<script>
+
+document.querySelectorAll('.faq-question').forEach(item => {
+item.addEventListener('click', () => {
+const answer = item.nextElementSibling;
+answer.style.display =
+answer.style.display === 'block' ? 'none' : 'block';
+});
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Catálogo HRCLN - Modelos Profissionais</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+/* BANNER NO TOPO (COM IMAGEM) */
+header {
+  color: white;
+  padding: 140px 20px; /* altura do banner */
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  /* Gradiente escuro por cima da imagem para o texto ficar legível */
+  background-image:
+    linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+    url("banner-descfin.jpg"); /* troque pelo nome real da sua imagem */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+header p {
+  font-size: 1.2em;
+  opacity: 0.95;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.category {
+  margin-bottom: 50px;
+}
+
+.category-title {
+  color: white;
+  font-size: 2em;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.card h3 {
+  color: #333;
+  font-size: 1.4em;
+  margin-bottom: 15px;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.card a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+footer {
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8em;
+  }
+
+  .category-title {
+    font-size: 1.5em;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+<header>
+
+  
+  <h1> Catálogo </h1>
+ 
+</header>
+
+<div class="container">
+  <!-- SAÚDE -->
+  <div class="category">
+    <h2 class="category-title">🏥 Saúde</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Clínica Médica</h3>
+        <p>Site completo para clínicas médicas</p>
+        <a href="saude/clinica-medica/">Ver Projeto →</a>
+      </div>
+      <div class="card">
+        <h3>Consultório Odontológico</h3>
+        <p>Website para dentistas e ortodontistas</p>
+        <a href="saude/consultorio-odontologico/">Ver Projeto →</a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ESTÉTICA E BELEZA -->
+  <div class="category">
+    <h2 class="category-title">💅 Estética e Beleza</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Clínica Estética</h3>
+        <p>Website moderno para clínicas de estética</p>
+        <a href="estetica-beleza/clinica-estetica/">Ver Projeto →</a>
+      </div>
+      <div class="card">
+        <h3>Salão de Beleza</h3>
+        <p>Site elegante para salões de beleza</p>
+        <a href="estetica-beleza/salao-de-beleza/">Ver Projeto →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ESPORTES E FITNESS -->
+  <div class="category">
+    <h2 class="category-title">💪 Esportes e Fitness</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Academia</h3>
+        <p>Site completo para academias de ginástica</p>
+        <a href="esportes-fitness/academia/">Ver Projeto →</a>
+      </div>
+      <div class="card">
+        <h3>Academia Titan</h3>
+        <p>Website premium para academias</p>
+        <a href="esportes-fitness/academia-titan/">Ver Projeto →</a>
+      </div>
+      <div class="card">
+        <h3>Jiu-Jitsu</h3>
+        <p>Site para academias de artes marciais</p>
+        <a href="esportes-fitness/jiu-jitsu/">Ver Projeto →</a>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <!-- EDUCAÇÃO -->
+  <div class="category">
+    <h2 class="category-title">📚 Educação</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Escola de Idiomas</h3>
+        <p>Website para escolas de línguas</p>
+        <a href="educacao/escola-idiomas/">Ver Projeto →</a>
+      </div>
+    </div>
+  </div>
+<!-- ALIMENTAÇÃO -->
+  <div class="category">
+    <h2 class="category-title">🍽️ Pizzaria</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Restaurante</h3>
+        <p>Website moderno para restaurantes</p>
+        <a href="alimentação/restaurante/">Ver Projeto →</a>
+      </div>
+      <div class="card">
+        <h3>Loja de Doces</h3>
+        <p>Site delicioso para confeitarias</p>
+        <a href="alimentação/loja-doces/">Ver Projeto →</a>
+      </div>
+      <div class="card">
+        <h3>Chocolano</h3>
+        <p>Website especial para chocolaterias</p>
+        <a href="alimentação/chocolano/">Ver Projeto →</a>
+      </div>
+    </div>
+  </div>
+
+
+<footer>
+  <p>&copy; 2026 HRCLN - Catálogo de Sites Profissionais | Todos os direitos reservados</p>
+</footer>
+</body>
+</html>
